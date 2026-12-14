@@ -18,7 +18,7 @@ Română și engleză, din bara de sus (se ține minte alegerea). Fără framewo
 
 | Ce | Unde |
 |---|---|
-| Numele atelierului (acum „Rotaru”) | `<title>`, bara de sus, `h1`, footer |
+| Numele atelierului (acum „Ciuciko”) | `<title>`, bara de sus, `h1`, footer |
 | Telefon, e-mail, adresă | secțiunea `#contact` |
 | Cele 5 lucrări (titlu, loc, an, o linie de material) | `<article class="piece">` |
 | Fotografiile | `img/` — vezi mai jos |
